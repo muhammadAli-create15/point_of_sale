@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "618675159581",
+    "project_id": "pointofsale-5683c",
+    "storage_bucket": "pointofsale-5683c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:618675159581:android:df48a9370f566050d7bcf4",
+        "android_client_info": {
+          "package_name": "com.example.point_of_sale"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqcW4HKowu1EClbWM5JAlHjMKQdyBB_AA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
